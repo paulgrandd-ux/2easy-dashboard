@@ -21,7 +21,10 @@
       "Bash(npx tsx:*)",
       "Bash(curl:*)",
       "Bash(python3:*)",
-      "Bash(pkill:*)"
+      "Bash(pkill:*)",
+      "Bash(git --version:*)",
+      "Bash(git config:*)",
+      "Bash(git add:*)"
     ]
   }
 }
